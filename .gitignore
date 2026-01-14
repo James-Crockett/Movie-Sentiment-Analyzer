@@ -1,3 +1,5 @@
 *.csv
-model
+model/linear_reg
 .gradio
+.venv
+*.pyc
