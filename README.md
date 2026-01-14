@@ -4,6 +4,10 @@ A Deep Learning application that classifies movie reviews as **Positive** or **N
 
 This project uses a Bidirectional LSTM (Long Short-Term Memory) neural network built with TensorFlow/Keras to understand the context of review text. It features a web-based user interface powered by Gradio.
 
+## Demo
+
+https://github.com/user-attachments/assets/2e9907b6-a6a5-48b2-92b1-85209a1bf0bd
+
 ## Features
 * **Deep Learning Model:** Uses Bi-LSTM to capture context from both directions.
 * **Text Preprocessing:** Implements NLTK-based cleaning (Stemming, Stopword removal).
