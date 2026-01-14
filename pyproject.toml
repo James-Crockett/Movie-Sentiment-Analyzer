@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "gradio>=6.3.0",
+    "keras>=3.13.0",
     "matplotlib>=3.10.8",
     "nltk>=3.9.2",
     "numpy>=2.4.1",
